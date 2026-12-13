@@ -36,7 +36,7 @@ Developed using **PHP and MySQL**, with **HTML, CSS, and JavaScript**, the proje
 ## Project Screenshots
 
 ### 1. Home Page
-![Home Page](project-images\main_page.png)
+![Home Page](project-images/main_page.png)
 
 ### 2. User Login
 ![User Login](project-images/user_login.png)
@@ -66,9 +66,7 @@ Follow these steps to run the project locally:
 
    `http://localhost/CapstoneProject/`
 
-## Contributors
 
-- **Frontend Development:** [@mdfaisalahmed057](https://github.com/mdfaisalahmed057)
 
 ## Project Information
 
